@@ -1,6 +1,6 @@
 # Do Transformers Actually Beat a Linear Model at Time Series Forecasting?
 
-Deep Learning mini project 2 of 3. This project re-examines the question raised by Zeng et al., *Are Transformers Effective for Time Series Forecasting?* (arXiv 2022, AAAI 2023): is a Transformer really better than a very simple linear model for forecasting?
+This project re-examines the question raised by Zeng et al., *Are Transformers Effective for Time Series Forecasting?* (arXiv 2022, AAAI 2023): is a Transformer really better than a very simple linear model for forecasting?
 
 **Short answer (on ETTh1, univariate target `OT`): no.** A tiny decomposition-plus-linear model (DLinear) had the lowest error at both horizons, with 8k to 57k parameters. A vanilla Transformer with 336k to 1.9M parameters was 1.9 to 2.3 times worse than DLinear, was less stable across seeds, and did not beat the naive "repeat the last value" baseline.
 
